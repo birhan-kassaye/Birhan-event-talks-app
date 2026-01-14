@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Mac
+.DS_Store
+
+# dotenv environment variables file
+.env
+
+# build output
+dist/
+build/
